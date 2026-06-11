@@ -99,7 +99,8 @@ Book Scraper Portfolio/
 
 ## 👤 Author
 
-**Dimas Nugroho**
+**Dimas Nugroho**  
+GitHub: [github.com/dmsstrn2704-ai](https://github.com/dmsstrn2704-ai)
 
 ---
 
